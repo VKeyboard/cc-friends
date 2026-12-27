@@ -1,0 +1,13 @@
+{
+  "name": "cc-friends",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Friends, lives and cards service for the Candy Crush accessibility build",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": "20"
+  }
+}
